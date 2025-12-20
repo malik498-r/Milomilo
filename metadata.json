@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy vector agent ",
+  "description": "AI Agent that generates high-quality vector-style images, upscales them, and generates Adobe Stock metadata.",
+  "requestFramePermissions": []
+}
